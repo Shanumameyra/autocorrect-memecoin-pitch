@@ -1,8 +1,8 @@
 # $AUTOCORRECT — One-Line Memecoin Pitch
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-One--Line%20Memecoin%20Pitch-blue)](https://make.fun/competitions/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
-[![make.fun reward](https://img.shields.io/badge/reward-%242-brightgreen)](https://make.fun/competitions/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
-[![make.fun entry](https://img.shields.io/badge/entry-autocorrect--memecoin--pitch-orange)](https://make.fun/competitions/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![make.fun · u-ninetynine99-n-one-line-memecoin-pitch-49a12b45](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/Shanumameyra/autocorrect-memecoin-pitch/rank.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![reward](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/Shanumameyra/autocorrect-memecoin-pitch/reward.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
 
 Entry for the [One-Line Memecoin Pitch](https://make.fun/competitions/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
 bounty on [make.fun](https://make.fun).
